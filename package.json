@@ -1,0 +1,25 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "dev": "npm -w server run dev & npm -w web run dev",
+    "build": "npm -w web run build",
+    "start": "npm -w server run start"
+  },
+  "workspaces": [
+    "web",
+    "server"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EgorovichUGC/steal-a.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EgorovichUGC/steal-a/issues"
+  },
+  "homepage": "https://github.com/EgorovichUGC/steal-a#readme"
+}
